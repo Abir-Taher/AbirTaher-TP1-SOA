@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Cinema>
+    <Films>
+        <Film id="F1">
+            <Titre>Inception</Titre>
+            <Realisateur>Christopher Nolan</Realisateur>
+            <Annee>2010</Annee>
+            <Genre>Science-Fiction</Genre>
+            <Duree>148</Duree>
+            <Note>8.8</Note>
+            <Acteurs>
+                <Acteur>
+                    <Nom>Leonardo DiCaprio</Nom>
+                    <DateNaissance>1974-11-11</DateNaissance>
+                    <Role>Dom Cobb</Role>
+                </Acteur>
+                <Acteur>
+                    <Nom>Joseph Gordon-Levitt</Nom>
+                    <DateNaissance>1981-02-17</DateNaissance>
+                    <Role>Arthur</Role>
+                </Acteur>
+            </Acteurs>
+        </Film>
+        <Film id="F2">
+            <Titre>The Dark Knight</Titre>
+            <Realisateur>Christopher Nolan</Realisateur>
+            <Annee>2008</Annee>
+            <Genre>Action</Genre>
+            <Duree>152</Duree>
+            <Note>9.0</Note>
+        </Film>
+    </Films>
+    <Utilisateurs>
+        <Utilisateur id="U1">
+            <Nom>Jean Dupont</Nom>
+            <Email>jean.dupont@mail.com</Email>
+            <FilmsPref>
+                <FilmRef>F1</FilmRef>
+                <FilmRef>F2</FilmRef>
+            </FilmsPref>
+        </Utilisateur>
+        <Utilisateur id="U2">
+            <Nom>Marie Curie</Nom>
+            <Email>marie.curie@mail.com</Email>
+            <FilmsPref>
+                <FilmRef>F1</FilmRef>
+            </FilmsPref>
+        </Utilisateur>
+    </Utilisateurs>
+</Cinema>

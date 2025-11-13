@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="Cinema">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="Films">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="Film" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="Titre" type="xs:string"/>
+                                        <xs:element name="Realisateur" type="xs:string"/>
+                                        <xs:element name="Annee" type="xs:gYear"/>
+                                        <xs:element name="Genre" type="xs:string"/>
+                                        <xs:element name="Duree" type="xs:int"/>
+                                        <xs:element name="Note" type="xs:decimal"/>
+                                        <xs:element name="Acteurs" minOccurs="0">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="Acteur" maxOccurs="unbounded">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <xs:element name="Nom" type="xs:string"/>
+                                                                <xs:element name="DateNaissance" type="xs:date"/>
+                                                                <xs:element name="Role" type="xs:string"/>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="id" type="xs:string" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <xs:element name="Utilisateurs">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="Utilisateur" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="Nom" type="xs:string"/>
+                                        <xs:element name="Email" type="xs:string"/>
+                                        <xs:element name="FilmsPref">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="FilmRef" type="xs:string" maxOccurs="unbounded"/>
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="id" type="xs:string" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
